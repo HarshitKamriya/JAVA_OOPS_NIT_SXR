@@ -12,3 +12,5 @@ for i,folder in enumerate(os.listdir(parent_folder),start=0):
 
         os.rename(old_path,new_path)
         print(f"Renamed: {folder} -> {new_name}")
+
+        
